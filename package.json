@@ -1,0 +1,32 @@
+{
+  "name": "space-crew",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SPACE CREW - co-op 2D space adventure (Phaser 3 + Node.js + Socket.IO)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "migrate": "node server/database/migrate.js",
+    "start": "node server/server.js",
+    "dev:server": "node --watch server/server.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "test": "node --test --test-reporter=spec \"tests/*.test.js\"",
+    "test:browser": "node tests/browser/art.mjs && node tests/browser/ui.mjs && node tests/browser/screens.mjs && node tests/browser/e2e.mjs",
+    "electron": "electron electron/main.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "pg": "^8.13.0",
+    "socket.io": "^4.8.0"
+  },
+  "devDependencies": {
+    "phaser": "^3.80.1",
+    "socket.io-client": "^4.8.0",
+    "vite": "^5.4.0",
+    "playwright": "^1.48.0"
+  },
+  "main": "electron/main.js"
+}
